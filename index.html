@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edi Prasetia - Digital Business Card</title>
+    
+    <meta property="og:title" content="Digital Business Card - Edi Prasetia">
+    <meta property="og:description" content="Finance Controller at The Trans Luxury Hotel">
+    <meta property="og:image" content="pics/1.jpeg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <div class="header-section">
+            <img src="pics/1.jpeg" alt="Edi Prasetia" class="profile-img">
+            <div class="logo-top-overlay">
+                <img src="pics/Logo2.png" alt="Logo Hotel">
+            </div>
+        </div>
+
+        <div class="info-section">
+            <h1 class="name">Edi Prasetia</h1>
+            <p class="title">Finance Controller</p>
+            
+            <div class="contact-list">
+                <a href="https://wa.me/628118118363" class="contact-item" target="_blank">
+                    <div class="icon-circle"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="text-info"><span>(+62) 811 8118 363</span></div>
+                </a>
+                
+                <a href="mailto:edi.prasetia@thetranshotel.com" class="contact-item">
+                    <div class="icon-circle"><i class="fa-regular fa-envelope"></i></div>
+                    <div class="text-info">edi.prasetia@thetranshotel.com</div>
+                </a>
+                
+                <a href="https://maps.app.goo.gl/xyz" target="_blank" class="contact-item">
+                    <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="text-info">
+                      Jl. Gatot Subroto No. 289,<br>
+                      Bandung 40273
+                    </div>
+                </a>
+
+                <a href="https://www.thetranshotel.com" target="_blank" class="website-link">
+                    www.thetranshotel.com
+                </a>
+
+                <div class="btn-wrapper">
+                    <a href="kontak-edi-prasetia.vcf" download="Edi_Prasetia.vcf" class="btn-add-contact">
+                        Add Contact
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        const isAndroid = /Android/i.test(navigator.userAgent);
+        if (isAndroid) {
+            const btn = document.querySelector('.btn-add-contact');
+            btn.addEventListener('click', function() {
+                alert('File kontak sedang diunduh. Silakan buka file dari notifikasi untuk menyimpannya.');
+            });
+        }
+    </script>
+</body>
+</html>

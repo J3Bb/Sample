@@ -1,0 +1,174 @@
+:root {
+  --gold: #b5a46d;
+  --dark-gold: #8e7d4a;
+  --text-black: #1a1a1a;
+  --bg-cream: #fdf9f0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.card-container {
+  background: white;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.header-section {
+  position: relative;
+  width: 100%;
+}
+
+.profile-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+.logo-top-overlay {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 90px;
+  z-index: 10;
+}
+
+.logo-top-overlay img {
+  width: 100%;
+  filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.5));
+}
+
+.info-section {
+  padding: 40px 25px;
+  margin-top: -50px; /* Membuat efek melengkung ke atas foto */
+  background: linear-gradient(135deg, var(--bg-cream) 0%, #f8f1da 100%);
+  border-radius: 40px 40px 0 0;
+  position: relative;
+  text-align: center;
+}
+
+.name {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-black);
+  margin-bottom: 5px;
+}
+
+.title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #777;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+/* Contact List */
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 320px; /* Menjaga teks tidak terlalu melebar */
+  text-decoration: none;
+  color: #444;
+}
+
+.icon-circle {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 15px;
+  color: var(--gold);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.text-info {
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Website Link Styling */
+.website-link {
+  text-decoration: none;
+  color: var(--text-black);
+  font-size: 14px;
+  font-weight: 500;
+  margin: 10px 0;
+  transition: 0.3s;
+}
+
+.website-link:hover {
+  color: var(--dark-gold);
+  text-decoration: underline;
+}
+
+/* Button */
+.btn-add-contact {
+  display: inline-flex;
+  align-items: center;
+  background-color: #c0a56b;
+  color: white;
+  padding: 12px 35px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(192, 165, 107, 0.3);
+  transition: 0.3s;
+}
+
+.btn-add-contact i {
+  margin-left: 10px;
+}
+
+.btn-add-contact:hover {
+  transform: translateY(-2px);
+  background-color: var(--dark-gold);
+}
+
+/* Animasi sederhana */
+.info-section > * {
+  animation: fadeInUp 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Delay Animasi */
+.name { animation-delay: 0.1s; }
+.title { animation-delay: 0.2s; }
+.contact-list { animation-delay: 0.3s; }
